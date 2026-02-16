@@ -1,0 +1,8 @@
+REDIS_HOST=redis-14679.c264.ap-south-1-1.ec2.cloud.redislabs.com
+REDIS_PORT=14679
+REDIS_USERNAME=default
+REDIS_PASSWORD=xtzNZki0YR5Zwdzh30Buxsg0NkBE9uGN
+MONGO_URI=mongodb://localhost:27017/bullmq-demo
+
+
+REDIS_URL=redis://default:xtzNZki0YR5Zwdzh30Buxsg0NkBE9uGN@redis-14679.c264.ap-south-1-1.ec2.cloud.redislabs.com:14679
